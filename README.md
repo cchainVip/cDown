@@ -1,7 +1,6 @@
 
 # SoftLaunch - 应用分发页面
-![License](https://img.shields.io/badge/License-MIT-green.svg)
-![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-blue.svg)
+
 
 ## 简介 📖
 这是一个简洁易用的**应用分发页面**，用户可以在此页面上下载适用于不同平台（Windows、macOS、Linux、iOS）的客户端。该页面旨在为用户提供快速的下载体验，帮助他们轻松获取所需的软件版本。
@@ -16,9 +15,6 @@
 该项目主要采用 Nuxt.js 3 作为核心框架，结合 Vue 3 和 TypeScript 开发，使用 Arco Design 作为 UI 组件库，Markdown-it 和相关插件用于 Markdown 内容的处理和渲染。
 
 ## 截图 🖼️
-![](https://io.onenov.cn/file/202410211536865.png)
-![](https://io.onenov.cn/file/202410211536832.png)
-![](https://io.onenov.cn/file/202410211537633.png)
 
 ---
 
@@ -61,12 +57,12 @@
 ---
 
 ## 部署方式 🚀
-你可以通过以下几种方式将该项目部署在自己的服务器上，或者直接[下载编译后的静态压缩包](https://github.com/onenov/SoftLaunch/releases)并编辑配置文件上传到你选择的服务器或静态页面托管。
+你可以通过以下几种方式将该项目部署在自己的服务器上，或者直接[下载编译后的静态压缩包]()并编辑配置文件上传到你选择的服务器或静态页面托管。
 
 ### 1. 克隆项目
 首先，克隆该仓库到你的本地环境。
 ```bash
-git clone https://github.com/onenov/SoftLaunch.git
+git clone https://github.com/cchainVip/cDown.git
 cd SoftLaunch
 ```
 ### 2. 安装依赖
